@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Connect in InstaGuard</title>
+  <style>
+    :root { color-scheme: dark; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      background: #0d1117;
+      color: #f3f4f6;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+    }
+    .card {
+      width: 100%;
+      max-width: 400px;
+      background: #161b22;
+      border: 1px solid #2a323e;
+      border-radius: 20px;
+      padding: 24px;
+      text-align: center;
+      box-sizing: border-box;
+    }
+    .badge {
+      display: inline-block;
+      background: #231f42;
+      color: #7c6bff;
+      font-weight: 700;
+      font-size: 12px;
+      letter-spacing: 0.06em;
+      padding: 6px 12px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+    h1 { font-size: 21px; margin: 0 0 8px; }
+    p { font-size: 14px; color: #9ca3af; line-height: 1.45; margin: 0 0 20px; }
+    .btn {
+      display: block;
+      width: 100%;
+      box-sizing: border-box;
+      padding: 14px 16px;
+      border-radius: 14px;
+      font-weight: 700;
+      font-size: 15px;
+      text-decoration: none;
+      border: none;
+      cursor: pointer;
+      margin-bottom: 10px;
+    }
+    .primary { background: #7c6bff; color: #f3f4f6; }
+    .secondary { background: #1f2631; color: #f3f4f6; border: 1px solid #2a323e; }
+    .note { font-size: 12px; color: #6b7280; margin-top: 10px; margin-bottom: 0; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="badge">INSTAGUARD PAIRING</div>
+    <h1>Opening InstaGuard…</h1>
+    <p id="desc">Tap below if the app does not open automatically.</p>
+    <a id="openBtn" class="btn primary" href="#">Connect in InstaGuard</a>
+    <button id="copyBtn" class="btn secondary" type="button">Copy Connect Link</button>
+    <p class="note">You can also paste the copied link inside InstaGuard's Pairing screen or Paste Partner Request box.</p>
+  </div>
+  <script>
+    (function () {
+      var search = window.location.search || "";
+      var intentUrl = "intent://pair" + search + "#Intent;scheme=instaguard;package=com.instaguard;end";
+      var schemeUrl = "instaguard://pair" + search;
+      var openBtn = document.getElementById("openBtn");
+      var copyBtn = document.getElementById("copyBtn");
+      var desc = document.getElementById("desc");
+
+      if (!search) {
+        desc.textContent = "No pairing invite data found in this link.";
+      }
+
+      openBtn.href = intentUrl;
+      openBtn.addEventListener("click", function () {
+        setTimeout(function () {
+          window.location.href = schemeUrl;
+        }, 250);
+      });
+
+      copyBtn.addEventListener("click", function () {
+        var text = window.location.href;
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(function () {
+            copyBtn.textContent = "Copied!";
+          });
+        } else {
+          copyBtn.textContent = "Copy from address bar";
+        }
+      });
+
+      if (search) {
+        window.location.replace(intentUrl);
+      }
+    })();
+  </script>
+</body>
+</html>
