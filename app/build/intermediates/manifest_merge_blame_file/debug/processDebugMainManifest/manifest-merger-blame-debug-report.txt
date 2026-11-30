@@ -1,0 +1,288 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.instaguard"
+4    android:versionCode="4"
+5    android:versionName="0.4.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="30"
+9        android:targetSdkVersion="36" />
+10
+11    <uses-permission android:name="android.permission.PACKAGE_USAGE_STATS" />
+11-->C:\Users\prave\.gemini\antigravity\scratch\InstaGuard-0.4.0\InstaGuard\app\src\main\AndroidManifest.xml:5:5-6:47
+11-->C:\Users\prave\.gemini\antigravity\scratch\InstaGuard-0.4.0\InstaGuard\app\src\main\AndroidManifest.xml:5:22-75
+12    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
+12-->C:\Users\prave\.gemini\antigravity\scratch\InstaGuard-0.4.0\InstaGuard\app\src\main\AndroidManifest.xml:7:5-78
+12-->C:\Users\prave\.gemini\antigravity\scratch\InstaGuard-0.4.0\InstaGuard\app\src\main\AndroidManifest.xml:7:22-75
+13    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+13-->C:\Users\prave\.gemini\antigravity\scratch\InstaGuard-0.4.0\InstaGuard\app\src\main\AndroidManifest.xml:8:5-77
+13-->C:\Users\prave\.gemini\antigravity\scratch\InstaGuard-0.4.0\InstaGuard\app\src\main\AndroidManifest.xml:8:22-74
+14    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE" />
+14-->C:\Users\prave\.gemini\antigravity\scratch\InstaGuard-0.4.0\InstaGuard\app\src\main\AndroidManifest.xml:9:5-89
+14-->C:\Users\prave\.gemini\antigravity\scratch\InstaGuard-0.4.0\InstaGuard\app\src\main\AndroidManifest.xml:9:22-86
+15    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+15-->C:\Users\prave\.gemini\antigravity\scratch\InstaGuard-0.4.0\InstaGuard\app\src\main\AndroidManifest.xml:10:5-77
+15-->C:\Users\prave\.gemini\antigravity\scratch\InstaGuard-0.4.0\InstaGuard\app\src\main\AndroidManifest.xml:10:22-74
+16
+17    <queries>
+17-->C:\Users\prave\.gemini\antigravity\scratch\InstaGuard-0.4.0\InstaGuard\app\src\main\AndroidManifest.xml:12:5-72
+18        <package android:name="com.instagram.android" />
+18-->C:\Users\prave\.gemini\antigravity\scratch\InstaGuard-0.4.0\InstaGuard\app\src\main\AndroidManifest.xml:12:14-62
+18-->C:\Users\prave\.gemini\antigravity\scratch\InstaGuard-0.4.0\InstaGuard\app\src\main\AndroidManifest.xml:12:23-59
+19    </queries>
+20    <!-- Although the *SdkVersion is captured in gradle build files, this is required for non gradle builds -->
+21    <!-- <uses-sdk android:minSdkVersion="14"/> -->
+22    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+22-->[com.google.android.datatransport:transport-backend-cct:2.3.3] C:\Users\prave\.gradle\caches\9.6.0\transforms\ea72da49ab51eec52eb86570b09c2b55\transformed\transport-backend-cct-2.3.3\AndroidManifest.xml:25:5-79
+22-->[com.google.android.datatransport:transport-backend-cct:2.3.3] C:\Users\prave\.gradle\caches\9.6.0\transforms\ea72da49ab51eec52eb86570b09c2b55\transformed\transport-backend-cct-2.3.3\AndroidManifest.xml:25:22-76
+23    <uses-permission android:name="android.permission.INTERNET" />
+23-->[com.google.android.datatransport:transport-backend-cct:2.3.3] C:\Users\prave\.gradle\caches\9.6.0\transforms\ea72da49ab51eec52eb86570b09c2b55\transformed\transport-backend-cct-2.3.3\AndroidManifest.xml:26:5-67
+23-->[com.google.android.datatransport:transport-backend-cct:2.3.3] C:\Users\prave\.gradle\caches\9.6.0\transforms\ea72da49ab51eec52eb86570b09c2b55\transformed\transport-backend-cct-2.3.3\AndroidManifest.xml:26:22-64
+24
+25    <application
+25-->C:\Users\prave\.gemini\antigravity\scratch\InstaGuard-0.4.0\InstaGuard\app\src\main\AndroidManifest.xml:14:5-64:19
+26        android:allowBackup="false"
+26-->C:\Users\prave\.gemini\antigravity\scratch\InstaGuard-0.4.0\InstaGuard\app\src\main\AndroidManifest.xml:16:9-36
+27        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+27-->[androidx.core:core:1.2.0] C:\Users\prave\.gradle\caches\9.6.0\transforms\21f60826ae7c287c08294fd146cb6c3f\transformed\core-1.2.0\AndroidManifest.xml:24:18-86
+28        android:debuggable="true"
+29        android:extractNativeLibs="false"
+30        android:label="InstaGuard"
+30-->C:\Users\prave\.gemini\antigravity\scratch\InstaGuard-0.4.0\InstaGuard\app\src\main\AndroidManifest.xml:15:9-35
+31        android:theme="@android:style/Theme.Material.NoActionBar" >
+31-->C:\Users\prave\.gemini\antigravity\scratch\InstaGuard-0.4.0\InstaGuard\app\src\main\AndroidManifest.xml:17:9-66
+32        <activity
+32-->C:\Users\prave\.gemini\antigravity\scratch\InstaGuard-0.4.0\InstaGuard\app\src\main\AndroidManifest.xml:18:9-23:20
+33            android:name="com.instaguard.MainActivity"
+33-->C:\Users\prave\.gemini\antigravity\scratch\InstaGuard-0.4.0\InstaGuard\app\src\main\AndroidManifest.xml:18:19-47
+34            android:exported="true" >
+34-->C:\Users\prave\.gemini\antigravity\scratch\InstaGuard-0.4.0\InstaGuard\app\src\main\AndroidManifest.xml:18:48-71
+35            <intent-filter>
+35-->C:\Users\prave\.gemini\antigravity\scratch\InstaGuard-0.4.0\InstaGuard\app\src\main\AndroidManifest.xml:19:13-22:29
+36                <action android:name="android.intent.action.MAIN" />
+36-->C:\Users\prave\.gemini\antigravity\scratch\InstaGuard-0.4.0\InstaGuard\app\src\main\AndroidManifest.xml:20:17-69
+36-->C:\Users\prave\.gemini\antigravity\scratch\InstaGuard-0.4.0\InstaGuard\app\src\main\AndroidManifest.xml:20:25-66
+37
+38                <category android:name="android.intent.category.LAUNCHER" />
+38-->C:\Users\prave\.gemini\antigravity\scratch\InstaGuard-0.4.0\InstaGuard\app\src\main\AndroidManifest.xml:21:17-77
+38-->C:\Users\prave\.gemini\antigravity\scratch\InstaGuard-0.4.0\InstaGuard\app\src\main\AndroidManifest.xml:21:27-74
+39            </intent-filter>
+40        </activity>
+41        <activity
+41-->C:\Users\prave\.gemini\antigravity\scratch\InstaGuard-0.4.0\InstaGuard\app\src\main\AndroidManifest.xml:24:9-33:20
+42            android:name="com.instaguard.PairActivity"
+42-->C:\Users\prave\.gemini\antigravity\scratch\InstaGuard-0.4.0\InstaGuard\app\src\main\AndroidManifest.xml:25:13-41
+43            android:exported="true"
+43-->C:\Users\prave\.gemini\antigravity\scratch\InstaGuard-0.4.0\InstaGuard\app\src\main\AndroidManifest.xml:26:13-36
+44            android:launchMode="singleTop" >
+44-->C:\Users\prave\.gemini\antigravity\scratch\InstaGuard-0.4.0\InstaGuard\app\src\main\AndroidManifest.xml:27:13-43
+45            <intent-filter>
+45-->C:\Users\prave\.gemini\antigravity\scratch\InstaGuard-0.4.0\InstaGuard\app\src\main\AndroidManifest.xml:28:13-32:29
+46                <action android:name="android.intent.action.SEND" />
+46-->C:\Users\prave\.gemini\antigravity\scratch\InstaGuard-0.4.0\InstaGuard\app\src\main\AndroidManifest.xml:29:17-69
+46-->C:\Users\prave\.gemini\antigravity\scratch\InstaGuard-0.4.0\InstaGuard\app\src\main\AndroidManifest.xml:29:25-66
+47
+48                <category android:name="android.intent.category.DEFAULT" />
+48-->C:\Users\prave\.gemini\antigravity\scratch\InstaGuard-0.4.0\InstaGuard\app\src\main\AndroidManifest.xml:30:17-76
+48-->C:\Users\prave\.gemini\antigravity\scratch\InstaGuard-0.4.0\InstaGuard\app\src\main\AndroidManifest.xml:30:27-73
+49
+50                <data android:mimeType="image/*" />
+50-->C:\Users\prave\.gemini\antigravity\scratch\InstaGuard-0.4.0\InstaGuard\app\src\main\AndroidManifest.xml:31:17-52
+50-->C:\Users\prave\.gemini\antigravity\scratch\InstaGuard-0.4.0\InstaGuard\app\src\main\AndroidManifest.xml:31:23-49
+51            </intent-filter>
+52        </activity>
+53
+54        <provider
+55            android:name="com.instaguard.QrProvider"
+55-->C:\Users\prave\.gemini\antigravity\scratch\InstaGuard-0.4.0\InstaGuard\app\src\main\AndroidManifest.xml:35:13-39
+56            android:authorities="com.instaguard.qr"
+56-->C:\Users\prave\.gemini\antigravity\scratch\InstaGuard-0.4.0\InstaGuard\app\src\main\AndroidManifest.xml:36:13-54
+57            android:exported="false"
+57-->C:\Users\prave\.gemini\antigravity\scratch\InstaGuard-0.4.0\InstaGuard\app\src\main\AndroidManifest.xml:37:13-37
+58            android:grantUriPermissions="true" />
+58-->C:\Users\prave\.gemini\antigravity\scratch\InstaGuard-0.4.0\InstaGuard\app\src\main\AndroidManifest.xml:38:13-47
+59
+60        <activity
+60-->C:\Users\prave\.gemini\antigravity\scratch\InstaGuard-0.4.0\InstaGuard\app\src\main\AndroidManifest.xml:39:9-77
+61            android:name="com.instaguard.UnlockActivity"
+61-->C:\Users\prave\.gemini\antigravity\scratch\InstaGuard-0.4.0\InstaGuard\app\src\main\AndroidManifest.xml:39:19-49
+62            android:exported="false" />
+62-->C:\Users\prave\.gemini\antigravity\scratch\InstaGuard-0.4.0\InstaGuard\app\src\main\AndroidManifest.xml:39:50-74
+63        <activity
+63-->C:\Users\prave\.gemini\antigravity\scratch\InstaGuard-0.4.0\InstaGuard\app\src\main\AndroidManifest.xml:40:9-57:20
+64            android:name="com.instaguard.ApproveActivity"
+64-->C:\Users\prave\.gemini\antigravity\scratch\InstaGuard-0.4.0\InstaGuard\app\src\main\AndroidManifest.xml:41:13-44
+65            android:exported="true"
+65-->C:\Users\prave\.gemini\antigravity\scratch\InstaGuard-0.4.0\InstaGuard\app\src\main\AndroidManifest.xml:42:13-36
+66            android:launchMode="singleTop" >
+66-->C:\Users\prave\.gemini\antigravity\scratch\InstaGuard-0.4.0\InstaGuard\app\src\main\AndroidManifest.xml:43:13-43
+67            <intent-filter>
+67-->C:\Users\prave\.gemini\antigravity\scratch\InstaGuard-0.4.0\InstaGuard\app\src\main\AndroidManifest.xml:44:13-49:29
+68                <action android:name="android.intent.action.VIEW" />
+68-->C:\Users\prave\.gemini\antigravity\scratch\InstaGuard-0.4.0\InstaGuard\app\src\main\AndroidManifest.xml:45:17-69
+68-->C:\Users\prave\.gemini\antigravity\scratch\InstaGuard-0.4.0\InstaGuard\app\src\main\AndroidManifest.xml:45:25-66
+69
+70                <category android:name="android.intent.category.DEFAULT" />
+70-->C:\Users\prave\.gemini\antigravity\scratch\InstaGuard-0.4.0\InstaGuard\app\src\main\AndroidManifest.xml:30:17-76
+70-->C:\Users\prave\.gemini\antigravity\scratch\InstaGuard-0.4.0\InstaGuard\app\src\main\AndroidManifest.xml:30:27-73
+71                <category android:name="android.intent.category.BROWSABLE" />
+71-->C:\Users\prave\.gemini\antigravity\scratch\InstaGuard-0.4.0\InstaGuard\app\src\main\AndroidManifest.xml:47:17-78
+71-->C:\Users\prave\.gemini\antigravity\scratch\InstaGuard-0.4.0\InstaGuard\app\src\main\AndroidManifest.xml:47:27-75
+72
+73                <data
+73-->C:\Users\prave\.gemini\antigravity\scratch\InstaGuard-0.4.0\InstaGuard\app\src\main\AndroidManifest.xml:31:17-52
+74                    android:host="approve"
+74-->C:\Users\prave\.gemini\antigravity\scratch\InstaGuard-0.4.0\InstaGuard\app\src\main\AndroidManifest.xml:48:51-73
+75                    android:scheme="instaguard" />
+75-->C:\Users\prave\.gemini\antigravity\scratch\InstaGuard-0.4.0\InstaGuard\app\src\main\AndroidManifest.xml:48:23-50
+76            </intent-filter>
+77            <intent-filter>
+77-->C:\Users\prave\.gemini\antigravity\scratch\InstaGuard-0.4.0\InstaGuard\app\src\main\AndroidManifest.xml:50:13-56:29
+78                <action android:name="android.intent.action.VIEW" />
+78-->C:\Users\prave\.gemini\antigravity\scratch\InstaGuard-0.4.0\InstaGuard\app\src\main\AndroidManifest.xml:45:17-69
+78-->C:\Users\prave\.gemini\antigravity\scratch\InstaGuard-0.4.0\InstaGuard\app\src\main\AndroidManifest.xml:45:25-66
+79
+80                <category android:name="android.intent.category.DEFAULT" />
+80-->C:\Users\prave\.gemini\antigravity\scratch\InstaGuard-0.4.0\InstaGuard\app\src\main\AndroidManifest.xml:30:17-76
+80-->C:\Users\prave\.gemini\antigravity\scratch\InstaGuard-0.4.0\InstaGuard\app\src\main\AndroidManifest.xml:30:27-73
+81                <category android:name="android.intent.category.BROWSABLE" />
+81-->C:\Users\prave\.gemini\antigravity\scratch\InstaGuard-0.4.0\InstaGuard\app\src\main\AndroidManifest.xml:47:17-78
+81-->C:\Users\prave\.gemini\antigravity\scratch\InstaGuard-0.4.0\InstaGuard\app\src\main\AndroidManifest.xml:47:27-75
+82
+83                <data
+83-->C:\Users\prave\.gemini\antigravity\scratch\InstaGuard-0.4.0\InstaGuard\app\src\main\AndroidManifest.xml:31:17-52
+84                    android:host="praveen55602.github.io"
+84-->C:\Users\prave\.gemini\antigravity\scratch\InstaGuard-0.4.0\InstaGuard\app\src\main\AndroidManifest.xml:48:51-73
+85                    android:pathPrefix="/AppUsageLimiter/approve"
+85-->C:\Users\prave\.gemini\antigravity\scratch\InstaGuard-0.4.0\InstaGuard\app\src\main\AndroidManifest.xml:54:84-129
+86                    android:scheme="https" />
+86-->C:\Users\prave\.gemini\antigravity\scratch\InstaGuard-0.4.0\InstaGuard\app\src\main\AndroidManifest.xml:48:23-50
+87                <data
+87-->C:\Users\prave\.gemini\antigravity\scratch\InstaGuard-0.4.0\InstaGuard\app\src\main\AndroidManifest.xml:31:17-52
+88                    android:host="praveen55602.github.io"
+88-->C:\Users\prave\.gemini\antigravity\scratch\InstaGuard-0.4.0\InstaGuard\app\src\main\AndroidManifest.xml:48:51-73
+89                    android:pathPrefix="/AppUsageLimiter/approve"
+89-->C:\Users\prave\.gemini\antigravity\scratch\InstaGuard-0.4.0\InstaGuard\app\src\main\AndroidManifest.xml:54:84-129
+90                    android:scheme="http" />
+90-->C:\Users\prave\.gemini\antigravity\scratch\InstaGuard-0.4.0\InstaGuard\app\src\main\AndroidManifest.xml:48:23-50
+91            </intent-filter>
+92        </activity>
+93
+94        <meta-data
+94-->C:\Users\prave\.gemini\antigravity\scratch\InstaGuard-0.4.0\InstaGuard\app\src\main\AndroidManifest.xml:58:9-101
+95            android:name="com.google.mlkit.vision.DEPENDENCIES"
+95-->C:\Users\prave\.gemini\antigravity\scratch\InstaGuard-0.4.0\InstaGuard\app\src\main\AndroidManifest.xml:58:20-71
+96            android:value="barcode_ui" />
+96-->C:\Users\prave\.gemini\antigravity\scratch\InstaGuard-0.4.0\InstaGuard\app\src\main\AndroidManifest.xml:58:72-98
+97
+98        <service
+98-->C:\Users\prave\.gemini\antigravity\scratch\InstaGuard-0.4.0\InstaGuard\app\src\main\AndroidManifest.xml:59:9-63:19
+99            android:name="com.instaguard.MonitorService"
+99-->C:\Users\prave\.gemini\antigravity\scratch\InstaGuard-0.4.0\InstaGuard\app\src\main\AndroidManifest.xml:59:18-48
+100            android:exported="false"
+100-->C:\Users\prave\.gemini\antigravity\scratch\InstaGuard-0.4.0\InstaGuard\app\src\main\AndroidManifest.xml:59:49-73
+101            android:foregroundServiceType="specialUse" >
+101-->C:\Users\prave\.gemini\antigravity\scratch\InstaGuard-0.4.0\InstaGuard\app\src\main\AndroidManifest.xml:60:13-55
+102            <property
+102-->C:\Users\prave\.gemini\antigravity\scratch\InstaGuard-0.4.0\InstaGuard\app\src\main\AndroidManifest.xml:61:13-62:126
+103                android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+103-->C:\Users\prave\.gemini\antigravity\scratch\InstaGuard-0.4.0\InstaGuard\app\src\main\AndroidManifest.xml:61:23-82
+104                android:value="Digital wellbeing: monitors usage of a user-selected app to enforce a self-set daily limit" />
+104-->C:\Users\prave\.gemini\antigravity\scratch\InstaGuard-0.4.0\InstaGuard\app\src\main\AndroidManifest.xml:62:17-123
+105        </service>
+106        <!--
+107        This activity is an invisible delegate activity to start scanner activity
+108        and receive result, so it's unnecessary to support screen orientation and
+109        we can avoid any side effect from activity recreation in any case.
+110        -->
+111        <activity
+111-->[com.google.android.gms:play-services-code-scanner:16.1.0] C:\Users\prave\.gradle\caches\9.6.0\transforms\52fb75d3ef1b55eb437d48b35bff74d0\transformed\play-services-code-scanner-16.1.0\AndroidManifest.xml:15:9-20:20
+112            android:name="com.google.mlkit.vision.codescanner.internal.GmsBarcodeScanningDelegateActivity"
+112-->[com.google.android.gms:play-services-code-scanner:16.1.0] C:\Users\prave\.gradle\caches\9.6.0\transforms\52fb75d3ef1b55eb437d48b35bff74d0\transformed\play-services-code-scanner-16.1.0\AndroidManifest.xml:16:13-107
+113            android:exported="false"
+113-->[com.google.android.gms:play-services-code-scanner:16.1.0] C:\Users\prave\.gradle\caches\9.6.0\transforms\52fb75d3ef1b55eb437d48b35bff74d0\transformed\play-services-code-scanner-16.1.0\AndroidManifest.xml:17:13-37
+114            android:screenOrientation="portrait" >
+114-->[com.google.android.gms:play-services-code-scanner:16.1.0] C:\Users\prave\.gradle\caches\9.6.0\transforms\52fb75d3ef1b55eb437d48b35bff74d0\transformed\play-services-code-scanner-16.1.0\AndroidManifest.xml:18:13-49
+115        </activity>
+116
+117        <service
+117-->[com.google.mlkit:vision-common:17.0.0] C:\Users\prave\.gradle\caches\9.6.0\transforms\99043e5e0937127c30259ed0353a5f5d\transformed\vision-common-17.0.0\AndroidManifest.xml:9:9-15:19
+118            android:name="com.google.mlkit.common.internal.MlKitComponentDiscoveryService"
+118-->[com.google.mlkit:vision-common:17.0.0] C:\Users\prave\.gradle\caches\9.6.0\transforms\99043e5e0937127c30259ed0353a5f5d\transformed\vision-common-17.0.0\AndroidManifest.xml:10:13-91
+119            android:directBootAware="true"
+119-->[com.google.mlkit:common:18.9.0] C:\Users\prave\.gradle\caches\9.6.0\transforms\0edb4cd653dbf54c666889474ad7467f\transformed\common-18.9.0\AndroidManifest.xml:17:13-43
+120            android:exported="false" >
+120-->[com.google.mlkit:vision-common:17.0.0] C:\Users\prave\.gradle\caches\9.6.0\transforms\99043e5e0937127c30259ed0353a5f5d\transformed\vision-common-17.0.0\AndroidManifest.xml:11:13-37
+121            <meta-data
+121-->[com.google.mlkit:vision-common:17.0.0] C:\Users\prave\.gradle\caches\9.6.0\transforms\99043e5e0937127c30259ed0353a5f5d\transformed\vision-common-17.0.0\AndroidManifest.xml:12:13-14:85
+122                android:name="com.google.firebase.components:com.google.mlkit.vision.common.internal.VisionCommonRegistrar"
+122-->[com.google.mlkit:vision-common:17.0.0] C:\Users\prave\.gradle\caches\9.6.0\transforms\99043e5e0937127c30259ed0353a5f5d\transformed\vision-common-17.0.0\AndroidManifest.xml:13:17-124
+123                android:value="com.google.firebase.components.ComponentRegistrar" />
+123-->[com.google.mlkit:vision-common:17.0.0] C:\Users\prave\.gradle\caches\9.6.0\transforms\99043e5e0937127c30259ed0353a5f5d\transformed\vision-common-17.0.0\AndroidManifest.xml:14:17-82
+124            <meta-data
+124-->[com.google.mlkit:common:18.9.0] C:\Users\prave\.gradle\caches\9.6.0\transforms\0edb4cd653dbf54c666889474ad7467f\transformed\common-18.9.0\AndroidManifest.xml:20:13-22:85
+125                android:name="com.google.firebase.components:com.google.mlkit.common.internal.CommonComponentRegistrar"
+125-->[com.google.mlkit:common:18.9.0] C:\Users\prave\.gradle\caches\9.6.0\transforms\0edb4cd653dbf54c666889474ad7467f\transformed\common-18.9.0\AndroidManifest.xml:21:17-120
+126                android:value="com.google.firebase.components.ComponentRegistrar" />
+126-->[com.google.mlkit:common:18.9.0] C:\Users\prave\.gradle\caches\9.6.0\transforms\0edb4cd653dbf54c666889474ad7467f\transformed\common-18.9.0\AndroidManifest.xml:22:17-82
+127        </service>
+128
+129        <provider
+129-->[com.google.mlkit:common:18.9.0] C:\Users\prave\.gradle\caches\9.6.0\transforms\0edb4cd653dbf54c666889474ad7467f\transformed\common-18.9.0\AndroidManifest.xml:9:9-13:38
+130            android:name="com.google.mlkit.common.internal.MlKitInitProvider"
+130-->[com.google.mlkit:common:18.9.0] C:\Users\prave\.gradle\caches\9.6.0\transforms\0edb4cd653dbf54c666889474ad7467f\transformed\common-18.9.0\AndroidManifest.xml:10:13-78
+131            android:authorities="com.instaguard.mlkitinitprovider"
+131-->[com.google.mlkit:common:18.9.0] C:\Users\prave\.gradle\caches\9.6.0\transforms\0edb4cd653dbf54c666889474ad7467f\transformed\common-18.9.0\AndroidManifest.xml:11:13-69
+132            android:exported="false"
+132-->[com.google.mlkit:common:18.9.0] C:\Users\prave\.gradle\caches\9.6.0\transforms\0edb4cd653dbf54c666889474ad7467f\transformed\common-18.9.0\AndroidManifest.xml:12:13-37
+133            android:initOrder="99" />
+133-->[com.google.mlkit:common:18.9.0] C:\Users\prave\.gradle\caches\9.6.0\transforms\0edb4cd653dbf54c666889474ad7467f\transformed\common-18.9.0\AndroidManifest.xml:13:13-35
+134
+135        <service
+135-->[com.google.android.datatransport:transport-backend-cct:2.3.3] C:\Users\prave\.gradle\caches\9.6.0\transforms\ea72da49ab51eec52eb86570b09c2b55\transformed\transport-backend-cct-2.3.3\AndroidManifest.xml:29:9-35:19
+136            android:name="com.google.android.datatransport.runtime.backends.TransportBackendDiscovery"
+136-->[com.google.android.datatransport:transport-backend-cct:2.3.3] C:\Users\prave\.gradle\caches\9.6.0\transforms\ea72da49ab51eec52eb86570b09c2b55\transformed\transport-backend-cct-2.3.3\AndroidManifest.xml:30:13-103
+137            android:exported="false" >
+137-->[com.google.android.datatransport:transport-backend-cct:2.3.3] C:\Users\prave\.gradle\caches\9.6.0\transforms\ea72da49ab51eec52eb86570b09c2b55\transformed\transport-backend-cct-2.3.3\AndroidManifest.xml:31:13-37
+138            <meta-data
+138-->[com.google.android.datatransport:transport-backend-cct:2.3.3] C:\Users\prave\.gradle\caches\9.6.0\transforms\ea72da49ab51eec52eb86570b09c2b55\transformed\transport-backend-cct-2.3.3\AndroidManifest.xml:32:13-34:39
+139                android:name="backend:com.google.android.datatransport.cct.CctBackendFactory"
+139-->[com.google.android.datatransport:transport-backend-cct:2.3.3] C:\Users\prave\.gradle\caches\9.6.0\transforms\ea72da49ab51eec52eb86570b09c2b55\transformed\transport-backend-cct-2.3.3\AndroidManifest.xml:33:17-94
+140                android:value="cct" />
+140-->[com.google.android.datatransport:transport-backend-cct:2.3.3] C:\Users\prave\.gradle\caches\9.6.0\transforms\ea72da49ab51eec52eb86570b09c2b55\transformed\transport-backend-cct-2.3.3\AndroidManifest.xml:34:17-36
+141        </service>
+142        <service
+142-->[com.google.android.datatransport:transport-runtime:2.2.6] C:\Users\prave\.gradle\caches\9.6.0\transforms\5dbcca5ca322cf0209cb5ffe257e073f\transformed\transport-runtime-2.2.6\AndroidManifest.xml:26:9-30:19
+143            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService"
+143-->[com.google.android.datatransport:transport-runtime:2.2.6] C:\Users\prave\.gradle\caches\9.6.0\transforms\5dbcca5ca322cf0209cb5ffe257e073f\transformed\transport-runtime-2.2.6\AndroidManifest.xml:27:13-117
+144            android:exported="false"
+144-->[com.google.android.datatransport:transport-runtime:2.2.6] C:\Users\prave\.gradle\caches\9.6.0\transforms\5dbcca5ca322cf0209cb5ffe257e073f\transformed\transport-runtime-2.2.6\AndroidManifest.xml:28:13-37
+145            android:permission="android.permission.BIND_JOB_SERVICE" >
+145-->[com.google.android.datatransport:transport-runtime:2.2.6] C:\Users\prave\.gradle\caches\9.6.0\transforms\5dbcca5ca322cf0209cb5ffe257e073f\transformed\transport-runtime-2.2.6\AndroidManifest.xml:29:13-69
+146        </service>
+147
+148        <receiver
+148-->[com.google.android.datatransport:transport-runtime:2.2.6] C:\Users\prave\.gradle\caches\9.6.0\transforms\5dbcca5ca322cf0209cb5ffe257e073f\transformed\transport-runtime-2.2.6\AndroidManifest.xml:32:9-34:40
+149            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver"
+149-->[com.google.android.datatransport:transport-runtime:2.2.6] C:\Users\prave\.gradle\caches\9.6.0\transforms\5dbcca5ca322cf0209cb5ffe257e073f\transformed\transport-runtime-2.2.6\AndroidManifest.xml:33:13-132
+150            android:exported="false" />
+150-->[com.google.android.datatransport:transport-runtime:2.2.6] C:\Users\prave\.gradle\caches\9.6.0\transforms\5dbcca5ca322cf0209cb5ffe257e073f\transformed\transport-runtime-2.2.6\AndroidManifest.xml:34:13-37
+151
+152        <activity
+152-->[com.google.android.gms:play-services-base:18.1.0] C:\Users\prave\.gradle\caches\9.6.0\transforms\205c500a0bfc1329c04d658d8f1a6cb7\transformed\play-services-base-18.1.0\AndroidManifest.xml:20:9-22:45
+153            android:name="com.google.android.gms.common.api.GoogleApiActivity"
+153-->[com.google.android.gms:play-services-base:18.1.0] C:\Users\prave\.gradle\caches\9.6.0\transforms\205c500a0bfc1329c04d658d8f1a6cb7\transformed\play-services-base-18.1.0\AndroidManifest.xml:20:19-85
+154            android:exported="false"
+154-->[com.google.android.gms:play-services-base:18.1.0] C:\Users\prave\.gradle\caches\9.6.0\transforms\205c500a0bfc1329c04d658d8f1a6cb7\transformed\play-services-base-18.1.0\AndroidManifest.xml:22:19-43
+155            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+155-->[com.google.android.gms:play-services-base:18.1.0] C:\Users\prave\.gradle\caches\9.6.0\transforms\205c500a0bfc1329c04d658d8f1a6cb7\transformed\play-services-base-18.1.0\AndroidManifest.xml:21:19-78
+156
+157        <meta-data
+157-->[com.google.android.gms:play-services-basement:18.1.0] C:\Users\prave\.gradle\caches\9.6.0\transforms\2d924a068a1bdda90c8976a4d93e5299\transformed\play-services-basement-18.1.0\AndroidManifest.xml:21:9-23:69
+158            android:name="com.google.android.gms.version"
+158-->[com.google.android.gms:play-services-basement:18.1.0] C:\Users\prave\.gradle\caches\9.6.0\transforms\2d924a068a1bdda90c8976a4d93e5299\transformed\play-services-basement-18.1.0\AndroidManifest.xml:22:13-58
+159            android:value="@integer/google_play_services_version" />
+159-->[com.google.android.gms:play-services-basement:18.1.0] C:\Users\prave\.gradle\caches\9.6.0\transforms\2d924a068a1bdda90c8976a4d93e5299\transformed\play-services-basement-18.1.0\AndroidManifest.xml:23:13-66
+160    </application>
+161
+162</manifest>
